@@ -1,0 +1,410 @@
+[2026-01-11T13:42:44.603+0000] {processor.py:161} INFO - Started process (PID=4135) to work on /opt/airflow/dags/dag.py
+[2026-01-11T13:42:44.677+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/dag.py for tasks to queue
+[2026-01-11T13:42:44.763+0000] {logging_mixin.py:188} INFO - [2026-01-11T13:42:44.725+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/dag.py
+[2026-01-11T13:42:45.067+0000] {processor.py:840} INFO - DAG(s) 'fetch_and_store_amazon_books' retrieved from /opt/airflow/dags/dag.py
+[2026-01-11T13:42:47.890+0000] {logging_mixin.py:188} INFO - [2026-01-11T13:42:47.885+0000] {override.py:1829} INFO - Created Permission View: can delete on DAG:fetch_and_store_amazon_books
+[2026-01-11T13:42:47.994+0000] {logging_mixin.py:188} INFO - [2026-01-11T13:42:47.993+0000] {override.py:1829} INFO - Created Permission View: can read on DAG:fetch_and_store_amazon_books
+[2026-01-11T13:42:48.059+0000] {logging_mixin.py:188} INFO - [2026-01-11T13:42:48.058+0000] {override.py:1829} INFO - Created Permission View: can edit on DAG:fetch_and_store_amazon_books
+[2026-01-11T13:42:48.067+0000] {logging_mixin.py:188} INFO - [2026-01-11T13:42:48.067+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-01-11T13:42:48.288+0000] {logging_mixin.py:188} INFO - [2026-01-11T13:42:48.287+0000] {dag.py:3118} INFO - Creating ORM DAG for fetch_and_store_amazon_books
+[2026-01-11T13:42:48.439+0000] {logging_mixin.py:188} INFO - [2026-01-11T13:42:48.438+0000] {dag.py:3954} INFO - Setting next_dagrun for fetch_and_store_amazon_books to None, run_after=None
+[2026-01-11T13:42:48.717+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/dag.py took 4.496 seconds
+[2026-01-11T13:43:33.090+0000] {processor.py:161} INFO - Started process (PID=4187) to work on /opt/airflow/dags/dag.py
+[2026-01-11T13:43:33.096+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/dag.py for tasks to queue
+[2026-01-11T13:43:33.101+0000] {logging_mixin.py:188} INFO - [2026-01-11T13:43:33.097+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/dag.py
+[2026-01-11T13:43:33.131+0000] {processor.py:840} INFO - DAG(s) 'fetch_and_store_amazon_books' retrieved from /opt/airflow/dags/dag.py
+[2026-01-11T13:43:33.234+0000] {logging_mixin.py:188} INFO - [2026-01-11T13:43:33.234+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-01-11T13:43:33.326+0000] {logging_mixin.py:188} INFO - [2026-01-11T13:43:33.326+0000] {dag.py:3954} INFO - Setting next_dagrun for fetch_and_store_amazon_books to None, run_after=None
+[2026-01-11T13:43:33.365+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/dag.py took 0.315 seconds
+[2026-01-11T13:44:08.581+0000] {processor.py:161} INFO - Started process (PID=4244) to work on /opt/airflow/dags/dag.py
+[2026-01-11T13:44:08.618+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/dag.py for tasks to queue
+[2026-01-11T13:44:08.664+0000] {logging_mixin.py:188} INFO - [2026-01-11T13:44:08.639+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/dag.py
+[2026-01-11T13:44:09.036+0000] {processor.py:840} INFO - DAG(s) 'fetch_and_store_amazon_books' retrieved from /opt/airflow/dags/dag.py
+[2026-01-11T13:44:10.048+0000] {logging_mixin.py:188} INFO - [2026-01-11T13:44:10.037+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-01-11T13:44:10.594+0000] {logging_mixin.py:188} INFO - [2026-01-11T13:44:10.588+0000] {dag.py:3954} INFO - Setting next_dagrun for fetch_and_store_amazon_books to None, run_after=None
+[2026-01-11T13:44:11.105+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/dag.py took 2.897 seconds
+[2026-01-11T13:45:26.406+0000] {processor.py:161} INFO - Started process (PID=4282) to work on /opt/airflow/dags/dag.py
+[2026-01-11T13:45:26.432+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/dag.py for tasks to queue
+[2026-01-11T13:45:26.473+0000] {logging_mixin.py:188} INFO - [2026-01-11T13:45:26.458+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/dag.py
+[2026-01-11T13:45:27.272+0000] {processor.py:840} INFO - DAG(s) 'fetch_and_store_amazon_books' retrieved from /opt/airflow/dags/dag.py
+[2026-01-11T13:45:29.082+0000] {logging_mixin.py:188} INFO - [2026-01-11T13:45:29.054+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-01-11T13:45:31.324+0000] {logging_mixin.py:188} INFO - [2026-01-11T13:45:31.308+0000] {dag.py:3954} INFO - Setting next_dagrun for fetch_and_store_amazon_books to None, run_after=None
+[2026-01-11T13:45:33.306+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/dag.py took 7.289 seconds
+[2026-01-11T13:47:49.682+0000] {processor.py:161} INFO - Started process (PID=4352) to work on /opt/airflow/dags/dag.py
+[2026-01-11T13:47:49.717+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/dag.py for tasks to queue
+[2026-01-11T13:47:49.721+0000] {logging_mixin.py:188} INFO - [2026-01-11T13:47:49.719+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/dag.py
+[2026-01-11T13:47:49.758+0000] {processor.py:840} INFO - DAG(s) 'fetch_and_store_amazon_books' retrieved from /opt/airflow/dags/dag.py
+[2026-01-11T13:47:51.005+0000] {logging_mixin.py:188} INFO - [2026-01-11T13:47:50.968+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-01-11T13:47:52.637+0000] {logging_mixin.py:188} INFO - [2026-01-11T13:47:52.619+0000] {dag.py:3954} INFO - Setting next_dagrun for fetch_and_store_amazon_books to None, run_after=None
+[2026-01-11T13:47:53.662+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/dag.py took 4.506 seconds
+[2026-01-11T13:49:00.850+0000] {processor.py:161} INFO - Started process (PID=4405) to work on /opt/airflow/dags/dag.py
+[2026-01-11T13:49:00.901+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/dag.py for tasks to queue
+[2026-01-11T13:49:00.924+0000] {logging_mixin.py:188} INFO - [2026-01-11T13:49:00.916+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/dag.py
+[2026-01-11T13:49:01.057+0000] {processor.py:840} INFO - DAG(s) 'fetch_and_store_amazon_books' retrieved from /opt/airflow/dags/dag.py
+[2026-01-11T13:49:01.452+0000] {logging_mixin.py:188} INFO - [2026-01-11T13:49:01.451+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-01-11T13:49:02.066+0000] {logging_mixin.py:188} INFO - [2026-01-11T13:49:02.064+0000] {dag.py:3954} INFO - Setting next_dagrun for fetch_and_store_amazon_books to None, run_after=None
+[2026-01-11T13:49:02.405+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/dag.py took 2.222 seconds
+[2026-01-11T13:49:52.504+0000] {processor.py:161} INFO - Started process (PID=4468) to work on /opt/airflow/dags/dag.py
+[2026-01-11T13:49:52.533+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/dag.py for tasks to queue
+[2026-01-11T13:49:52.551+0000] {logging_mixin.py:188} INFO - [2026-01-11T13:49:52.544+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/dag.py
+[2026-01-11T13:49:52.643+0000] {processor.py:840} INFO - DAG(s) 'fetch_and_store_amazon_books' retrieved from /opt/airflow/dags/dag.py
+[2026-01-11T13:49:52.993+0000] {logging_mixin.py:188} INFO - [2026-01-11T13:49:52.991+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-01-11T13:49:53.473+0000] {logging_mixin.py:188} INFO - [2026-01-11T13:49:53.472+0000] {dag.py:3954} INFO - Setting next_dagrun for fetch_and_store_amazon_books to None, run_after=None
+[2026-01-11T13:49:53.794+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/dag.py took 1.410 seconds
+[2026-01-11T13:50:32.054+0000] {processor.py:161} INFO - Started process (PID=4509) to work on /opt/airflow/dags/dag.py
+[2026-01-11T13:50:32.070+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/dag.py for tasks to queue
+[2026-01-11T13:50:32.083+0000] {logging_mixin.py:188} INFO - [2026-01-11T13:50:32.079+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/dag.py
+[2026-01-11T13:50:32.153+0000] {processor.py:840} INFO - DAG(s) 'fetch_and_store_amazon_books' retrieved from /opt/airflow/dags/dag.py
+[2026-01-11T13:50:32.507+0000] {logging_mixin.py:188} INFO - [2026-01-11T13:50:32.506+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-01-11T13:50:32.653+0000] {logging_mixin.py:188} INFO - [2026-01-11T13:50:32.652+0000] {dag.py:3954} INFO - Setting next_dagrun for fetch_and_store_amazon_books to None, run_after=None
+[2026-01-11T13:50:32.754+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/dag.py took 0.847 seconds
+[2026-01-11T13:51:07.048+0000] {processor.py:161} INFO - Started process (PID=4559) to work on /opt/airflow/dags/dag.py
+[2026-01-11T13:51:07.055+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/dag.py for tasks to queue
+[2026-01-11T13:51:07.063+0000] {logging_mixin.py:188} INFO - [2026-01-11T13:51:07.060+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/dag.py
+[2026-01-11T13:51:07.112+0000] {processor.py:840} INFO - DAG(s) 'fetch_and_store_amazon_books' retrieved from /opt/airflow/dags/dag.py
+[2026-01-11T13:51:07.303+0000] {logging_mixin.py:188} INFO - [2026-01-11T13:51:07.302+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-01-11T13:51:07.539+0000] {logging_mixin.py:188} INFO - [2026-01-11T13:51:07.536+0000] {dag.py:3954} INFO - Setting next_dagrun for fetch_and_store_amazon_books to None, run_after=None
+[2026-01-11T13:51:07.728+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/dag.py took 0.721 seconds
+[2026-01-11T13:51:38.229+0000] {processor.py:161} INFO - Started process (PID=4600) to work on /opt/airflow/dags/dag.py
+[2026-01-11T13:51:38.235+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/dag.py for tasks to queue
+[2026-01-11T13:51:38.239+0000] {logging_mixin.py:188} INFO - [2026-01-11T13:51:38.237+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/dag.py
+[2026-01-11T13:51:38.260+0000] {processor.py:840} INFO - DAG(s) 'fetch_and_store_amazon_books' retrieved from /opt/airflow/dags/dag.py
+[2026-01-11T13:51:38.351+0000] {logging_mixin.py:188} INFO - [2026-01-11T13:51:38.350+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-01-11T13:51:38.455+0000] {logging_mixin.py:188} INFO - [2026-01-11T13:51:38.454+0000] {dag.py:3954} INFO - Setting next_dagrun for fetch_and_store_amazon_books to None, run_after=None
+[2026-01-11T13:51:38.563+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/dag.py took 0.365 seconds
+[2026-01-11T13:52:09.512+0000] {processor.py:161} INFO - Started process (PID=4653) to work on /opt/airflow/dags/dag.py
+[2026-01-11T13:52:09.526+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/dag.py for tasks to queue
+[2026-01-11T13:52:09.533+0000] {logging_mixin.py:188} INFO - [2026-01-11T13:52:09.529+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/dag.py
+[2026-01-11T13:52:09.610+0000] {processor.py:840} INFO - DAG(s) 'fetch_and_store_amazon_books' retrieved from /opt/airflow/dags/dag.py
+[2026-01-11T13:52:09.913+0000] {logging_mixin.py:188} INFO - [2026-01-11T13:52:09.910+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-01-11T13:52:10.091+0000] {logging_mixin.py:188} INFO - [2026-01-11T13:52:10.090+0000] {dag.py:3954} INFO - Setting next_dagrun for fetch_and_store_amazon_books to None, run_after=None
+[2026-01-11T13:52:10.192+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/dag.py took 0.797 seconds
+[2026-01-11T13:52:40.833+0000] {processor.py:161} INFO - Started process (PID=4712) to work on /opt/airflow/dags/dag.py
+[2026-01-11T13:52:40.850+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/dag.py for tasks to queue
+[2026-01-11T13:52:40.869+0000] {logging_mixin.py:188} INFO - [2026-01-11T13:52:40.861+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/dag.py
+[2026-01-11T13:52:40.995+0000] {processor.py:840} INFO - DAG(s) 'fetch_and_store_amazon_books' retrieved from /opt/airflow/dags/dag.py
+[2026-01-11T13:52:41.291+0000] {logging_mixin.py:188} INFO - [2026-01-11T13:52:41.290+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-01-11T13:52:41.648+0000] {logging_mixin.py:188} INFO - [2026-01-11T13:52:41.647+0000] {dag.py:3954} INFO - Setting next_dagrun for fetch_and_store_amazon_books to None, run_after=None
+[2026-01-11T13:52:41.920+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/dag.py took 1.236 seconds
+[2026-01-11T13:53:12.224+0000] {processor.py:161} INFO - Started process (PID=4771) to work on /opt/airflow/dags/dag.py
+[2026-01-11T13:53:12.228+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/dag.py for tasks to queue
+[2026-01-11T13:53:12.232+0000] {logging_mixin.py:188} INFO - [2026-01-11T13:53:12.230+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/dag.py
+[2026-01-11T13:53:12.257+0000] {processor.py:840} INFO - DAG(s) 'fetch_and_store_amazon_books' retrieved from /opt/airflow/dags/dag.py
+[2026-01-11T13:53:12.348+0000] {logging_mixin.py:188} INFO - [2026-01-11T13:53:12.347+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-01-11T13:53:12.463+0000] {logging_mixin.py:188} INFO - [2026-01-11T13:53:12.462+0000] {dag.py:3954} INFO - Setting next_dagrun for fetch_and_store_amazon_books to None, run_after=None
+[2026-01-11T13:53:12.538+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/dag.py took 0.346 seconds
+[2026-01-11T13:53:45.039+0000] {processor.py:161} INFO - Started process (PID=4817) to work on /opt/airflow/dags/dag.py
+[2026-01-11T13:53:45.052+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/dag.py for tasks to queue
+[2026-01-11T13:53:45.072+0000] {logging_mixin.py:188} INFO - [2026-01-11T13:53:45.065+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/dag.py
+[2026-01-11T13:53:45.202+0000] {processor.py:840} INFO - DAG(s) 'fetch_and_store_amazon_books' retrieved from /opt/airflow/dags/dag.py
+[2026-01-11T13:53:45.494+0000] {logging_mixin.py:188} INFO - [2026-01-11T13:53:45.492+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-01-11T13:53:45.761+0000] {logging_mixin.py:188} INFO - [2026-01-11T13:53:45.759+0000] {dag.py:3954} INFO - Setting next_dagrun for fetch_and_store_amazon_books to None, run_after=None
+[2026-01-11T13:53:45.981+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/dag.py took 1.003 seconds
+[2026-01-11T13:54:18.958+0000] {processor.py:161} INFO - Started process (PID=4874) to work on /opt/airflow/dags/dag.py
+[2026-01-11T13:54:18.965+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/dag.py for tasks to queue
+[2026-01-11T13:54:18.967+0000] {logging_mixin.py:188} INFO - [2026-01-11T13:54:18.966+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/dag.py
+[2026-01-11T13:54:19.025+0000] {processor.py:840} INFO - DAG(s) 'fetch_and_store_amazon_books' retrieved from /opt/airflow/dags/dag.py
+[2026-01-11T13:54:19.132+0000] {logging_mixin.py:188} INFO - [2026-01-11T13:54:19.131+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-01-11T13:54:19.241+0000] {logging_mixin.py:188} INFO - [2026-01-11T13:54:19.240+0000] {dag.py:3954} INFO - Setting next_dagrun for fetch_and_store_amazon_books to None, run_after=None
+[2026-01-11T13:54:19.326+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/dag.py took 0.429 seconds
+[2026-01-11T13:54:54.304+0000] {processor.py:161} INFO - Started process (PID=4934) to work on /opt/airflow/dags/dag.py
+[2026-01-11T13:54:54.311+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/dag.py for tasks to queue
+[2026-01-11T13:54:54.322+0000] {logging_mixin.py:188} INFO - [2026-01-11T13:54:54.317+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/dag.py
+[2026-01-11T13:54:54.372+0000] {processor.py:840} INFO - DAG(s) 'fetch_and_store_amazon_books' retrieved from /opt/airflow/dags/dag.py
+[2026-01-11T13:54:54.728+0000] {logging_mixin.py:188} INFO - [2026-01-11T13:54:54.724+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-01-11T13:54:55.091+0000] {logging_mixin.py:188} INFO - [2026-01-11T13:54:55.090+0000] {dag.py:3954} INFO - Setting next_dagrun for fetch_and_store_amazon_books to None, run_after=None
+[2026-01-11T13:54:55.358+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/dag.py took 1.094 seconds
+[2026-01-11T13:55:26.159+0000] {processor.py:161} INFO - Started process (PID=4992) to work on /opt/airflow/dags/dag.py
+[2026-01-11T13:55:26.169+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/dag.py for tasks to queue
+[2026-01-11T13:55:26.184+0000] {logging_mixin.py:188} INFO - [2026-01-11T13:55:26.181+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/dag.py
+[2026-01-11T13:55:26.261+0000] {processor.py:840} INFO - DAG(s) 'fetch_and_store_amazon_books' retrieved from /opt/airflow/dags/dag.py
+[2026-01-11T13:55:26.570+0000] {logging_mixin.py:188} INFO - [2026-01-11T13:55:26.569+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-01-11T13:55:27.071+0000] {logging_mixin.py:188} INFO - [2026-01-11T13:55:27.069+0000] {dag.py:3954} INFO - Setting next_dagrun for fetch_and_store_amazon_books to None, run_after=None
+[2026-01-11T13:55:27.147+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/dag.py took 1.085 seconds
+[2026-01-11T13:55:57.638+0000] {processor.py:161} INFO - Started process (PID=5050) to work on /opt/airflow/dags/dag.py
+[2026-01-11T13:55:57.648+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/dag.py for tasks to queue
+[2026-01-11T13:55:57.662+0000] {logging_mixin.py:188} INFO - [2026-01-11T13:55:57.657+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/dag.py
+[2026-01-11T13:55:57.693+0000] {processor.py:840} INFO - DAG(s) 'fetch_and_store_amazon_books' retrieved from /opt/airflow/dags/dag.py
+[2026-01-11T13:55:57.816+0000] {logging_mixin.py:188} INFO - [2026-01-11T13:55:57.814+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-01-11T13:55:58.053+0000] {logging_mixin.py:188} INFO - [2026-01-11T13:55:58.052+0000] {dag.py:3954} INFO - Setting next_dagrun for fetch_and_store_amazon_books to None, run_after=None
+[2026-01-11T13:55:58.211+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/dag.py took 0.649 seconds
+[2026-01-11T13:56:28.518+0000] {processor.py:161} INFO - Started process (PID=5109) to work on /opt/airflow/dags/dag.py
+[2026-01-11T13:56:28.524+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/dag.py for tasks to queue
+[2026-01-11T13:56:28.532+0000] {logging_mixin.py:188} INFO - [2026-01-11T13:56:28.528+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/dag.py
+[2026-01-11T13:56:28.566+0000] {processor.py:840} INFO - DAG(s) 'fetch_and_store_amazon_books' retrieved from /opt/airflow/dags/dag.py
+[2026-01-11T13:56:28.706+0000] {logging_mixin.py:188} INFO - [2026-01-11T13:56:28.705+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-01-11T13:56:28.861+0000] {logging_mixin.py:188} INFO - [2026-01-11T13:56:28.860+0000] {dag.py:3954} INFO - Setting next_dagrun for fetch_and_store_amazon_books to None, run_after=None
+[2026-01-11T13:56:28.970+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/dag.py took 0.536 seconds
+[2026-01-11T13:57:00.302+0000] {processor.py:161} INFO - Started process (PID=5164) to work on /opt/airflow/dags/dag.py
+[2026-01-11T13:57:00.308+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/dag.py for tasks to queue
+[2026-01-11T13:57:00.312+0000] {logging_mixin.py:188} INFO - [2026-01-11T13:57:00.310+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/dag.py
+[2026-01-11T13:57:00.334+0000] {processor.py:840} INFO - DAG(s) 'fetch_and_store_amazon_books' retrieved from /opt/airflow/dags/dag.py
+[2026-01-11T13:57:00.418+0000] {logging_mixin.py:188} INFO - [2026-01-11T13:57:00.417+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-01-11T13:57:00.551+0000] {logging_mixin.py:188} INFO - [2026-01-11T13:57:00.550+0000] {dag.py:3954} INFO - Setting next_dagrun for fetch_and_store_amazon_books to None, run_after=None
+[2026-01-11T13:57:00.788+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/dag.py took 0.559 seconds
+[2026-01-11T13:57:32.497+0000] {processor.py:161} INFO - Started process (PID=5217) to work on /opt/airflow/dags/dag.py
+[2026-01-11T13:57:32.503+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/dag.py for tasks to queue
+[2026-01-11T13:57:32.509+0000] {logging_mixin.py:188} INFO - [2026-01-11T13:57:32.505+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/dag.py
+[2026-01-11T13:57:32.552+0000] {processor.py:840} INFO - DAG(s) 'fetch_and_store_amazon_books' retrieved from /opt/airflow/dags/dag.py
+[2026-01-11T13:57:32.778+0000] {logging_mixin.py:188} INFO - [2026-01-11T13:57:32.777+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-01-11T13:57:33.039+0000] {logging_mixin.py:188} INFO - [2026-01-11T13:57:33.036+0000] {dag.py:3954} INFO - Setting next_dagrun for fetch_and_store_amazon_books to None, run_after=None
+[2026-01-11T13:57:33.203+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/dag.py took 0.807 seconds
+[2026-01-11T13:58:03.934+0000] {processor.py:161} INFO - Started process (PID=5276) to work on /opt/airflow/dags/dag.py
+[2026-01-11T13:58:03.947+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/dag.py for tasks to queue
+[2026-01-11T13:58:03.959+0000] {logging_mixin.py:188} INFO - [2026-01-11T13:58:03.953+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/dag.py
+[2026-01-11T13:58:04.023+0000] {processor.py:840} INFO - DAG(s) 'fetch_and_store_amazon_books' retrieved from /opt/airflow/dags/dag.py
+[2026-01-11T13:58:04.205+0000] {logging_mixin.py:188} INFO - [2026-01-11T13:58:04.204+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-01-11T13:58:04.414+0000] {logging_mixin.py:188} INFO - [2026-01-11T13:58:04.414+0000] {dag.py:3954} INFO - Setting next_dagrun for fetch_and_store_amazon_books to None, run_after=None
+[2026-01-11T13:58:04.497+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/dag.py took 0.661 seconds
+[2026-01-11T13:58:34.927+0000] {processor.py:161} INFO - Started process (PID=5335) to work on /opt/airflow/dags/dag.py
+[2026-01-11T13:58:34.931+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/dag.py for tasks to queue
+[2026-01-11T13:58:34.935+0000] {logging_mixin.py:188} INFO - [2026-01-11T13:58:34.933+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/dag.py
+[2026-01-11T13:58:34.955+0000] {processor.py:840} INFO - DAG(s) 'fetch_and_store_amazon_books' retrieved from /opt/airflow/dags/dag.py
+[2026-01-11T13:58:35.042+0000] {logging_mixin.py:188} INFO - [2026-01-11T13:58:35.041+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-01-11T13:58:35.151+0000] {logging_mixin.py:188} INFO - [2026-01-11T13:58:35.148+0000] {dag.py:3954} INFO - Setting next_dagrun for fetch_and_store_amazon_books to None, run_after=None
+[2026-01-11T13:58:35.237+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/dag.py took 0.342 seconds
+[2026-01-11T13:59:08.088+0000] {processor.py:161} INFO - Started process (PID=5391) to work on /opt/airflow/dags/dag.py
+[2026-01-11T13:59:08.093+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/dag.py for tasks to queue
+[2026-01-11T13:59:08.096+0000] {logging_mixin.py:188} INFO - [2026-01-11T13:59:08.095+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/dag.py
+[2026-01-11T13:59:08.118+0000] {processor.py:840} INFO - DAG(s) 'fetch_and_store_amazon_books' retrieved from /opt/airflow/dags/dag.py
+[2026-01-11T13:59:08.256+0000] {logging_mixin.py:188} INFO - [2026-01-11T13:59:08.255+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-01-11T13:59:08.403+0000] {logging_mixin.py:188} INFO - [2026-01-11T13:59:08.402+0000] {dag.py:3954} INFO - Setting next_dagrun for fetch_and_store_amazon_books to None, run_after=None
+[2026-01-11T13:59:08.484+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/dag.py took 0.440 seconds
+[2026-01-11T13:59:44.556+0000] {processor.py:161} INFO - Started process (PID=5450) to work on /opt/airflow/dags/dag.py
+[2026-01-11T13:59:44.566+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/dag.py for tasks to queue
+[2026-01-11T13:59:44.576+0000] {logging_mixin.py:188} INFO - [2026-01-11T13:59:44.571+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/dag.py
+[2026-01-11T13:59:44.634+0000] {processor.py:840} INFO - DAG(s) 'fetch_and_store_amazon_books' retrieved from /opt/airflow/dags/dag.py
+[2026-01-11T13:59:44.858+0000] {logging_mixin.py:188} INFO - [2026-01-11T13:59:44.857+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-01-11T13:59:44.991+0000] {logging_mixin.py:188} INFO - [2026-01-11T13:59:44.990+0000] {dag.py:3954} INFO - Setting next_dagrun for fetch_and_store_amazon_books to None, run_after=None
+[2026-01-11T13:59:45.066+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/dag.py took 0.570 seconds
+[2026-01-11T14:00:18.259+0000] {processor.py:161} INFO - Started process (PID=5504) to work on /opt/airflow/dags/dag.py
+[2026-01-11T14:00:18.270+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/dag.py for tasks to queue
+[2026-01-11T14:00:18.277+0000] {logging_mixin.py:188} INFO - [2026-01-11T14:00:18.275+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/dag.py
+[2026-01-11T14:00:18.331+0000] {processor.py:840} INFO - DAG(s) 'fetch_and_store_amazon_books' retrieved from /opt/airflow/dags/dag.py
+[2026-01-11T14:00:18.572+0000] {logging_mixin.py:188} INFO - [2026-01-11T14:00:18.570+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-01-11T14:00:18.895+0000] {logging_mixin.py:188} INFO - [2026-01-11T14:00:18.894+0000] {dag.py:3954} INFO - Setting next_dagrun for fetch_and_store_amazon_books to None, run_after=None
+[2026-01-11T14:00:19.018+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/dag.py took 0.859 seconds
+[2026-01-11T14:00:50.356+0000] {processor.py:161} INFO - Started process (PID=5561) to work on /opt/airflow/dags/dag.py
+[2026-01-11T14:00:50.372+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/dag.py for tasks to queue
+[2026-01-11T14:00:50.394+0000] {logging_mixin.py:188} INFO - [2026-01-11T14:00:50.378+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/dag.py
+[2026-01-11T14:00:50.514+0000] {processor.py:840} INFO - DAG(s) 'fetch_and_store_amazon_books' retrieved from /opt/airflow/dags/dag.py
+[2026-01-11T14:00:50.852+0000] {logging_mixin.py:188} INFO - [2026-01-11T14:00:50.847+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-01-11T14:00:51.311+0000] {logging_mixin.py:188} INFO - [2026-01-11T14:00:51.308+0000] {dag.py:3954} INFO - Setting next_dagrun for fetch_and_store_amazon_books to None, run_after=None
+[2026-01-11T14:00:51.625+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/dag.py took 1.414 seconds
+[2026-01-11T14:01:21.862+0000] {processor.py:161} INFO - Started process (PID=5618) to work on /opt/airflow/dags/dag.py
+[2026-01-11T14:01:21.868+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/dag.py for tasks to queue
+[2026-01-11T14:01:21.872+0000] {logging_mixin.py:188} INFO - [2026-01-11T14:01:21.870+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/dag.py
+[2026-01-11T14:01:21.898+0000] {processor.py:840} INFO - DAG(s) 'fetch_and_store_amazon_books' retrieved from /opt/airflow/dags/dag.py
+[2026-01-11T14:01:22.029+0000] {logging_mixin.py:188} INFO - [2026-01-11T14:01:22.028+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-01-11T14:01:22.166+0000] {logging_mixin.py:188} INFO - [2026-01-11T14:01:22.165+0000] {dag.py:3954} INFO - Setting next_dagrun for fetch_and_store_amazon_books to None, run_after=None
+[2026-01-11T14:01:22.240+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/dag.py took 0.422 seconds
+[2026-01-11T14:01:53.808+0000] {processor.py:161} INFO - Started process (PID=5661) to work on /opt/airflow/dags/dag.py
+[2026-01-11T14:01:53.813+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/dag.py for tasks to queue
+[2026-01-11T14:01:53.817+0000] {logging_mixin.py:188} INFO - [2026-01-11T14:01:53.815+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/dag.py
+[2026-01-11T14:01:53.840+0000] {processor.py:840} INFO - DAG(s) 'fetch_and_store_amazon_books' retrieved from /opt/airflow/dags/dag.py
+[2026-01-11T14:01:53.945+0000] {logging_mixin.py:188} INFO - [2026-01-11T14:01:53.944+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-01-11T14:01:54.067+0000] {logging_mixin.py:188} INFO - [2026-01-11T14:01:54.066+0000] {dag.py:3954} INFO - Setting next_dagrun for fetch_and_store_amazon_books to None, run_after=None
+[2026-01-11T14:01:54.143+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/dag.py took 0.380 seconds
+[2026-01-11T14:02:26.754+0000] {processor.py:161} INFO - Started process (PID=5713) to work on /opt/airflow/dags/dag.py
+[2026-01-11T14:02:26.759+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/dag.py for tasks to queue
+[2026-01-11T14:02:26.769+0000] {logging_mixin.py:188} INFO - [2026-01-11T14:02:26.766+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/dag.py
+[2026-01-11T14:02:26.796+0000] {processor.py:840} INFO - DAG(s) 'fetch_and_store_amazon_books' retrieved from /opt/airflow/dags/dag.py
+[2026-01-11T14:02:26.925+0000] {logging_mixin.py:188} INFO - [2026-01-11T14:02:26.924+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-01-11T14:02:27.127+0000] {logging_mixin.py:188} INFO - [2026-01-11T14:02:27.123+0000] {dag.py:3954} INFO - Setting next_dagrun for fetch_and_store_amazon_books to None, run_after=None
+[2026-01-11T14:02:27.233+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/dag.py took 0.543 seconds
+[2026-01-11T14:03:00.080+0000] {processor.py:161} INFO - Started process (PID=5767) to work on /opt/airflow/dags/dag.py
+[2026-01-11T14:03:00.121+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/dag.py for tasks to queue
+[2026-01-11T14:03:00.156+0000] {logging_mixin.py:188} INFO - [2026-01-11T14:03:00.135+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/dag.py
+[2026-01-11T14:03:00.296+0000] {processor.py:840} INFO - DAG(s) 'fetch_and_store_amazon_books' retrieved from /opt/airflow/dags/dag.py
+[2026-01-11T14:03:00.578+0000] {logging_mixin.py:188} INFO - [2026-01-11T14:03:00.577+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-01-11T14:03:00.966+0000] {logging_mixin.py:188} INFO - [2026-01-11T14:03:00.959+0000] {dag.py:3954} INFO - Setting next_dagrun for fetch_and_store_amazon_books to None, run_after=None
+[2026-01-11T14:03:01.196+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/dag.py took 1.333 seconds
+[2026-01-11T14:03:31.775+0000] {processor.py:161} INFO - Started process (PID=5826) to work on /opt/airflow/dags/dag.py
+[2026-01-11T14:03:31.782+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/dag.py for tasks to queue
+[2026-01-11T14:03:31.791+0000] {logging_mixin.py:188} INFO - [2026-01-11T14:03:31.789+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/dag.py
+[2026-01-11T14:03:31.839+0000] {processor.py:840} INFO - DAG(s) 'fetch_and_store_amazon_books' retrieved from /opt/airflow/dags/dag.py
+[2026-01-11T14:03:32.069+0000] {logging_mixin.py:188} INFO - [2026-01-11T14:03:32.064+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-01-11T14:03:32.470+0000] {logging_mixin.py:188} INFO - [2026-01-11T14:03:32.460+0000] {dag.py:3954} INFO - Setting next_dagrun for fetch_and_store_amazon_books to None, run_after=None
+[2026-01-11T14:03:32.730+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/dag.py took 1.034 seconds
+[2026-01-11T14:04:02.992+0000] {processor.py:161} INFO - Started process (PID=5885) to work on /opt/airflow/dags/dag.py
+[2026-01-11T14:04:02.997+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/dag.py for tasks to queue
+[2026-01-11T14:04:03.002+0000] {logging_mixin.py:188} INFO - [2026-01-11T14:04:03.000+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/dag.py
+[2026-01-11T14:04:03.029+0000] {processor.py:840} INFO - DAG(s) 'fetch_and_store_amazon_books' retrieved from /opt/airflow/dags/dag.py
+[2026-01-11T14:04:03.122+0000] {logging_mixin.py:188} INFO - [2026-01-11T14:04:03.121+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-01-11T14:04:03.253+0000] {logging_mixin.py:188} INFO - [2026-01-11T14:04:03.252+0000] {dag.py:3954} INFO - Setting next_dagrun for fetch_and_store_amazon_books to None, run_after=None
+[2026-01-11T14:04:03.336+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/dag.py took 0.399 seconds
+[2026-01-11T14:04:33.624+0000] {processor.py:161} INFO - Started process (PID=5940) to work on /opt/airflow/dags/dag.py
+[2026-01-11T14:04:33.632+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/dag.py for tasks to queue
+[2026-01-11T14:04:33.635+0000] {logging_mixin.py:188} INFO - [2026-01-11T14:04:33.634+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/dag.py
+[2026-01-11T14:04:33.664+0000] {processor.py:840} INFO - DAG(s) 'fetch_and_store_amazon_books' retrieved from /opt/airflow/dags/dag.py
+[2026-01-11T14:04:33.814+0000] {logging_mixin.py:188} INFO - [2026-01-11T14:04:33.813+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-01-11T14:04:33.969+0000] {logging_mixin.py:188} INFO - [2026-01-11T14:04:33.968+0000] {dag.py:3954} INFO - Setting next_dagrun for fetch_and_store_amazon_books to None, run_after=None
+[2026-01-11T14:04:34.098+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/dag.py took 0.544 seconds
+[2026-01-11T14:05:10.973+0000] {processor.py:161} INFO - Started process (PID=6004) to work on /opt/airflow/dags/dag.py
+[2026-01-11T14:05:10.978+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/dag.py for tasks to queue
+[2026-01-11T14:05:10.983+0000] {logging_mixin.py:188} INFO - [2026-01-11T14:05:10.981+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/dag.py
+[2026-01-11T14:05:11.009+0000] {processor.py:840} INFO - DAG(s) 'fetch_and_store_amazon_books' retrieved from /opt/airflow/dags/dag.py
+[2026-01-11T14:05:11.106+0000] {logging_mixin.py:188} INFO - [2026-01-11T14:05:11.106+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-01-11T14:05:11.210+0000] {logging_mixin.py:188} INFO - [2026-01-11T14:05:11.209+0000] {dag.py:3954} INFO - Setting next_dagrun for fetch_and_store_amazon_books to None, run_after=None
+[2026-01-11T14:05:11.288+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/dag.py took 0.349 seconds
+[2026-01-11T14:05:44.143+0000] {processor.py:161} INFO - Started process (PID=6049) to work on /opt/airflow/dags/dag.py
+[2026-01-11T14:05:44.148+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/dag.py for tasks to queue
+[2026-01-11T14:05:44.152+0000] {logging_mixin.py:188} INFO - [2026-01-11T14:05:44.150+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/dag.py
+[2026-01-11T14:05:44.177+0000] {processor.py:840} INFO - DAG(s) 'fetch_and_store_amazon_books' retrieved from /opt/airflow/dags/dag.py
+[2026-01-11T14:05:44.273+0000] {logging_mixin.py:188} INFO - [2026-01-11T14:05:44.270+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-01-11T14:05:44.466+0000] {logging_mixin.py:188} INFO - [2026-01-11T14:05:44.463+0000] {dag.py:3954} INFO - Setting next_dagrun for fetch_and_store_amazon_books to None, run_after=None
+[2026-01-11T14:05:44.603+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/dag.py took 0.521 seconds
+[2026-01-11T14:06:15.790+0000] {processor.py:161} INFO - Started process (PID=6108) to work on /opt/airflow/dags/dag.py
+[2026-01-11T14:06:15.803+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/dag.py for tasks to queue
+[2026-01-11T14:06:15.808+0000] {logging_mixin.py:188} INFO - [2026-01-11T14:06:15.806+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/dag.py
+[2026-01-11T14:06:15.834+0000] {processor.py:840} INFO - DAG(s) 'fetch_and_store_amazon_books' retrieved from /opt/airflow/dags/dag.py
+[2026-01-11T14:06:16.004+0000] {logging_mixin.py:188} INFO - [2026-01-11T14:06:16.003+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-01-11T14:06:16.314+0000] {logging_mixin.py:188} INFO - [2026-01-11T14:06:16.313+0000] {dag.py:3954} INFO - Setting next_dagrun for fetch_and_store_amazon_books to None, run_after=None
+[2026-01-11T14:06:16.550+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/dag.py took 0.911 seconds
+[2026-01-11T14:06:46.932+0000] {processor.py:161} INFO - Started process (PID=6166) to work on /opt/airflow/dags/dag.py
+[2026-01-11T14:06:46.943+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/dag.py for tasks to queue
+[2026-01-11T14:06:46.960+0000] {logging_mixin.py:188} INFO - [2026-01-11T14:06:46.950+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/dag.py
+[2026-01-11T14:06:47.048+0000] {processor.py:840} INFO - DAG(s) 'fetch_and_store_amazon_books' retrieved from /opt/airflow/dags/dag.py
+[2026-01-11T14:06:47.311+0000] {logging_mixin.py:188} INFO - [2026-01-11T14:06:47.307+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-01-11T14:06:47.537+0000] {logging_mixin.py:188} INFO - [2026-01-11T14:06:47.536+0000] {dag.py:3954} INFO - Setting next_dagrun for fetch_and_store_amazon_books to None, run_after=None
+[2026-01-11T14:06:47.638+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/dag.py took 0.855 seconds
+[2026-01-11T14:07:18.203+0000] {processor.py:161} INFO - Started process (PID=6226) to work on /opt/airflow/dags/dag.py
+[2026-01-11T14:07:18.219+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/dag.py for tasks to queue
+[2026-01-11T14:07:18.230+0000] {logging_mixin.py:188} INFO - [2026-01-11T14:07:18.225+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/dag.py
+[2026-01-11T14:07:18.284+0000] {processor.py:840} INFO - DAG(s) 'fetch_and_store_amazon_books' retrieved from /opt/airflow/dags/dag.py
+[2026-01-11T14:07:18.445+0000] {logging_mixin.py:188} INFO - [2026-01-11T14:07:18.444+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-01-11T14:07:18.551+0000] {logging_mixin.py:188} INFO - [2026-01-11T14:07:18.549+0000] {dag.py:3954} INFO - Setting next_dagrun for fetch_and_store_amazon_books to None, run_after=None
+[2026-01-11T14:07:18.632+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/dag.py took 0.464 seconds
+[2026-01-11T14:07:53.605+0000] {processor.py:161} INFO - Started process (PID=6282) to work on /opt/airflow/dags/dag.py
+[2026-01-11T14:07:53.611+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/dag.py for tasks to queue
+[2026-01-11T14:07:53.618+0000] {logging_mixin.py:188} INFO - [2026-01-11T14:07:53.616+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/dag.py
+[2026-01-11T14:07:53.650+0000] {processor.py:840} INFO - DAG(s) 'fetch_and_store_amazon_books' retrieved from /opt/airflow/dags/dag.py
+[2026-01-11T14:07:53.760+0000] {logging_mixin.py:188} INFO - [2026-01-11T14:07:53.759+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-01-11T14:07:53.874+0000] {logging_mixin.py:188} INFO - [2026-01-11T14:07:53.873+0000] {dag.py:3954} INFO - Setting next_dagrun for fetch_and_store_amazon_books to None, run_after=None
+[2026-01-11T14:07:53.950+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/dag.py took 0.388 seconds
+[2026-01-11T14:08:25.153+0000] {processor.py:161} INFO - Started process (PID=6327) to work on /opt/airflow/dags/dag.py
+[2026-01-11T14:08:25.176+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/dag.py for tasks to queue
+[2026-01-11T14:08:25.187+0000] {logging_mixin.py:188} INFO - [2026-01-11T14:08:25.185+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/dag.py
+[2026-01-11T14:08:25.292+0000] {processor.py:840} INFO - DAG(s) 'fetch_and_store_amazon_books' retrieved from /opt/airflow/dags/dag.py
+[2026-01-11T14:08:25.421+0000] {logging_mixin.py:188} INFO - [2026-01-11T14:08:25.420+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-01-11T14:08:25.542+0000] {logging_mixin.py:188} INFO - [2026-01-11T14:08:25.541+0000] {dag.py:3954} INFO - Setting next_dagrun for fetch_and_store_amazon_books to None, run_after=None
+[2026-01-11T14:08:25.618+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/dag.py took 0.606 seconds
+[2026-01-11T14:08:57.549+0000] {processor.py:161} INFO - Started process (PID=6385) to work on /opt/airflow/dags/dag.py
+[2026-01-11T14:08:57.569+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/dag.py for tasks to queue
+[2026-01-11T14:08:57.586+0000] {logging_mixin.py:188} INFO - [2026-01-11T14:08:57.577+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/dag.py
+[2026-01-11T14:08:57.723+0000] {processor.py:840} INFO - DAG(s) 'fetch_and_store_amazon_books' retrieved from /opt/airflow/dags/dag.py
+[2026-01-11T14:08:58.061+0000] {logging_mixin.py:188} INFO - [2026-01-11T14:08:58.060+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-01-11T14:08:58.413+0000] {logging_mixin.py:188} INFO - [2026-01-11T14:08:58.408+0000] {dag.py:3954} INFO - Setting next_dagrun for fetch_and_store_amazon_books to None, run_after=None
+[2026-01-11T14:08:58.747+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/dag.py took 1.365 seconds
+[2026-01-11T14:09:29.153+0000] {processor.py:161} INFO - Started process (PID=6445) to work on /opt/airflow/dags/dag.py
+[2026-01-11T14:09:29.166+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/dag.py for tasks to queue
+[2026-01-11T14:09:29.182+0000] {logging_mixin.py:188} INFO - [2026-01-11T14:09:29.177+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/dag.py
+[2026-01-11T14:09:29.220+0000] {processor.py:840} INFO - DAG(s) 'fetch_and_store_amazon_books' retrieved from /opt/airflow/dags/dag.py
+[2026-01-11T14:09:29.352+0000] {logging_mixin.py:188} INFO - [2026-01-11T14:09:29.351+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-01-11T14:09:29.475+0000] {logging_mixin.py:188} INFO - [2026-01-11T14:09:29.474+0000] {dag.py:3954} INFO - Setting next_dagrun for fetch_and_store_amazon_books to None, run_after=None
+[2026-01-11T14:09:29.551+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/dag.py took 0.487 seconds
+[2026-01-11T14:10:00.410+0000] {processor.py:161} INFO - Started process (PID=6504) to work on /opt/airflow/dags/dag.py
+[2026-01-11T14:10:00.414+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/dag.py for tasks to queue
+[2026-01-11T14:10:00.418+0000] {logging_mixin.py:188} INFO - [2026-01-11T14:10:00.416+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/dag.py
+[2026-01-11T14:10:00.440+0000] {processor.py:840} INFO - DAG(s) 'fetch_and_store_amazon_books' retrieved from /opt/airflow/dags/dag.py
+[2026-01-11T14:10:00.545+0000] {logging_mixin.py:188} INFO - [2026-01-11T14:10:00.544+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-01-11T14:10:00.677+0000] {logging_mixin.py:188} INFO - [2026-01-11T14:10:00.677+0000] {dag.py:3954} INFO - Setting next_dagrun for fetch_and_store_amazon_books to None, run_after=None
+[2026-01-11T14:10:00.781+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/dag.py took 0.440 seconds
+[2026-01-11T14:10:34.036+0000] {processor.py:161} INFO - Started process (PID=6551) to work on /opt/airflow/dags/dag.py
+[2026-01-11T14:10:34.045+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/dag.py for tasks to queue
+[2026-01-11T14:10:34.050+0000] {logging_mixin.py:188} INFO - [2026-01-11T14:10:34.047+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/dag.py
+[2026-01-11T14:10:34.106+0000] {processor.py:840} INFO - DAG(s) 'fetch_and_store_amazon_books' retrieved from /opt/airflow/dags/dag.py
+[2026-01-11T14:10:34.207+0000] {logging_mixin.py:188} INFO - [2026-01-11T14:10:34.206+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-01-11T14:10:34.319+0000] {logging_mixin.py:188} INFO - [2026-01-11T14:10:34.318+0000] {dag.py:3954} INFO - Setting next_dagrun for fetch_and_store_amazon_books to None, run_after=None
+[2026-01-11T14:10:34.395+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/dag.py took 0.407 seconds
+[2026-01-11T14:11:11.817+0000] {processor.py:161} INFO - Started process (PID=6598) to work on /opt/airflow/dags/dag.py
+[2026-01-11T14:11:11.868+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/dag.py for tasks to queue
+[2026-01-11T14:11:11.903+0000] {logging_mixin.py:188} INFO - [2026-01-11T14:11:11.882+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/dag.py
+[2026-01-11T14:11:12.033+0000] {processor.py:840} INFO - DAG(s) 'fetch_and_store_amazon_books' retrieved from /opt/airflow/dags/dag.py
+[2026-01-11T14:11:13.010+0000] {logging_mixin.py:188} INFO - [2026-01-11T14:11:12.995+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-01-11T14:11:14.288+0000] {logging_mixin.py:188} INFO - [2026-01-11T14:11:14.274+0000] {dag.py:3954} INFO - Setting next_dagrun for fetch_and_store_amazon_books to None, run_after=None
+[2026-01-11T14:11:14.879+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/dag.py took 3.258 seconds
+[2026-01-11T14:12:04.241+0000] {processor.py:161} INFO - Started process (PID=6631) to work on /opt/airflow/dags/dag.py
+[2026-01-11T14:12:04.323+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/dag.py for tasks to queue
+[2026-01-11T14:12:04.341+0000] {logging_mixin.py:188} INFO - [2026-01-11T14:12:04.337+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/dag.py
+[2026-01-11T14:12:04.761+0000] {processor.py:840} INFO - DAG(s) 'fetch_and_store_amazon_books' retrieved from /opt/airflow/dags/dag.py
+[2026-01-11T14:12:05.930+0000] {logging_mixin.py:188} INFO - [2026-01-11T14:12:05.928+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-01-11T14:12:07.582+0000] {logging_mixin.py:188} INFO - [2026-01-11T14:12:07.582+0000] {dag.py:3954} INFO - Setting next_dagrun for fetch_and_store_amazon_books to None, run_after=None
+[2026-01-11T14:12:08.867+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/dag.py took 5.191 seconds
+[2026-01-11T14:12:54.927+0000] {processor.py:161} INFO - Started process (PID=6676) to work on /opt/airflow/dags/dag.py
+[2026-01-11T14:12:54.960+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/dag.py for tasks to queue
+[2026-01-11T14:12:54.995+0000] {logging_mixin.py:188} INFO - [2026-01-11T14:12:54.978+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/dag.py
+[2026-01-11T14:12:55.126+0000] {processor.py:840} INFO - DAG(s) 'fetch_and_store_amazon_books' retrieved from /opt/airflow/dags/dag.py
+[2026-01-11T14:12:55.772+0000] {logging_mixin.py:188} INFO - [2026-01-11T14:12:55.761+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-01-11T14:12:57.151+0000] {logging_mixin.py:188} INFO - [2026-01-11T14:12:57.135+0000] {dag.py:3954} INFO - Setting next_dagrun for fetch_and_store_amazon_books to None, run_after=None
+[2026-01-11T14:12:57.592+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/dag.py took 2.984 seconds
+[2026-01-11T14:14:30.448+0000] {processor.py:161} INFO - Started process (PID=6724) to work on /opt/airflow/dags/dag.py
+[2026-01-11T14:14:30.520+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/dag.py for tasks to queue
+[2026-01-11T14:14:30.553+0000] {logging_mixin.py:188} INFO - [2026-01-11T14:14:30.542+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/dag.py
+[2026-01-11T14:14:30.841+0000] {processor.py:840} INFO - DAG(s) 'fetch_and_store_amazon_books' retrieved from /opt/airflow/dags/dag.py
+[2026-01-11T14:14:31.489+0000] {logging_mixin.py:188} INFO - [2026-01-11T14:14:31.476+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-01-11T14:14:32.878+0000] {logging_mixin.py:188} INFO - [2026-01-11T14:14:32.859+0000] {dag.py:3954} INFO - Setting next_dagrun for fetch_and_store_amazon_books to None, run_after=None
+[2026-01-11T14:14:34.514+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/dag.py took 4.431 seconds
+[2026-01-11T14:16:19.474+0000] {processor.py:161} INFO - Started process (PID=6789) to work on /opt/airflow/dags/dag.py
+[2026-01-11T14:16:19.498+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/dag.py for tasks to queue
+[2026-01-11T14:16:19.589+0000] {logging_mixin.py:188} INFO - [2026-01-11T14:16:19.538+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/dag.py
+[2026-01-11T14:16:19.896+0000] {processor.py:840} INFO - DAG(s) 'fetch_and_store_amazon_books' retrieved from /opt/airflow/dags/dag.py
+[2026-01-11T14:16:20.891+0000] {logging_mixin.py:188} INFO - [2026-01-11T14:16:20.877+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-01-11T14:16:22.315+0000] {logging_mixin.py:188} INFO - [2026-01-11T14:16:22.310+0000] {dag.py:3954} INFO - Setting next_dagrun for fetch_and_store_amazon_books to None, run_after=None
+[2026-01-11T14:16:24.417+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/dag.py took 5.358 seconds
+[2026-01-11T14:17:47.821+0000] {processor.py:161} INFO - Started process (PID=6843) to work on /opt/airflow/dags/dag.py
+[2026-01-11T14:17:47.841+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/dag.py for tasks to queue
+[2026-01-11T14:17:47.867+0000] {logging_mixin.py:188} INFO - [2026-01-11T14:17:47.856+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/dag.py
+[2026-01-11T14:17:58.773+0000] {logging_mixin.py:188} INFO - [2026-01-11T14:17:58.764+0000] {dagbag.py:355} ERROR - Failed to import: /opt/airflow/dags/dag.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/dagbag.py", line 351, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 995, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/opt/airflow/dags/dag.py", line 11, in <module>
+    from bs4 import BeautifulStoneSoupful
+ImportError: cannot import name 'BeautifulStoneSoupful' from 'bs4' (/home/airflow/.local/lib/python3.12/site-packages/bs4/__init__.py). Did you mean: 'BeautifulStoneSoup'?
+[2026-01-11T14:17:58.790+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/dag.py
+[2026-01-11T14:17:59.400+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/dag.py took 11.728 seconds
+[2026-01-11T14:19:17.460+0000] {processor.py:161} INFO - Started process (PID=6919) to work on /opt/airflow/dags/dag.py
+[2026-01-11T14:19:17.472+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/dag.py for tasks to queue
+[2026-01-11T14:19:17.484+0000] {logging_mixin.py:188} INFO - [2026-01-11T14:19:17.479+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/dag.py
+[2026-01-11T14:19:25.507+0000] {logging_mixin.py:188} INFO - [2026-01-11T14:19:25.489+0000] {dagbag.py:355} ERROR - Failed to import: /opt/airflow/dags/dag.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/dagbag.py", line 351, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 995, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/opt/airflow/dags/dag.py", line 11, in <module>
+    from bs4 import BeautifulStoneSoupful
+ImportError: cannot import name 'BeautifulStoneSoupful' from 'bs4' (/home/airflow/.local/lib/python3.12/site-packages/bs4/__init__.py). Did you mean: 'BeautifulStoneSoup'?
+[2026-01-11T14:19:25.512+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/dag.py
+[2026-01-11T14:19:25.618+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/dag.py took 8.284 seconds
+[2026-01-11T14:19:59.712+0000] {processor.py:161} INFO - Started process (PID=6985) to work on /opt/airflow/dags/dag.py
+[2026-01-11T14:19:59.734+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/dag.py for tasks to queue
+[2026-01-11T14:19:59.749+0000] {logging_mixin.py:188} INFO - [2026-01-11T14:19:59.739+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/dag.py
+[2026-01-11T14:20:11.156+0000] {logging_mixin.py:188} INFO - [2026-01-11T14:20:11.074+0000] {dagbag.py:355} ERROR - Failed to import: /opt/airflow/dags/dag.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/dagbag.py", line 351, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 995, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/opt/airflow/dags/dag.py", line 11, in <module>
+    from bs4 import BeautifulStoneSoupful
+ImportError: cannot import name 'BeautifulStoneSoupful' from 'bs4' (/home/airflow/.local/lib/python3.12/site-packages/bs4/__init__.py). Did you mean: 'BeautifulStoneSoup'?
+[2026-01-11T14:20:11.169+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/dag.py
+[2026-01-11T14:20:11.681+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/dag.py took 12.120 seconds
+[2026-01-11T14:20:43.059+0000] {processor.py:161} INFO - Started process (PID=7047) to work on /opt/airflow/dags/dag.py
+[2026-01-11T14:20:43.077+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/dag.py for tasks to queue
+[2026-01-11T14:20:43.092+0000] {logging_mixin.py:188} INFO - [2026-01-11T14:20:43.082+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/dag.py
+[2026-01-11T14:20:53.037+0000] {logging_mixin.py:188} INFO - [2026-01-11T14:20:53.035+0000] {dagbag.py:355} ERROR - Failed to import: /opt/airflow/dags/dag.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/dagbag.py", line 351, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 995, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/opt/airflow/dags/dag.py", line 11, in <module>
+    from bs4 import BeautifulStoneSoupful
+ImportError: cannot import name 'BeautifulStoneSoupful' from 'bs4' (/home/airflow/.local/lib/python3.12/site-packages/bs4/__init__.py). Did you mean: 'BeautifulStoneSoup'?
+[2026-01-11T14:20:53.038+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/dag.py
+[2026-01-11T14:20:53.059+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/dag.py took 10.220 seconds
