@@ -12,53 +12,76 @@ from bs4 import BeautifulSoup
 from airflow.operators.python import PythonOperator
 from airflow.providers.postgres.operators.postgres import PostgresOperator
 from airflow.providers.postgres.hooks.postgres import PostgresHook
+from selenium import webdriver
+from selenium.webdriver.chrome.service import Service
+from selenium.webdriver.common.by import By
+from selenium.webdriver.chrome.options import Options
+from webdriver_manager.chrome import ChromeDriverManager
+import time
+import random
 
-headers = {
-    "Referer": 'https://www.amazon.com/',
-    "Sec-Ch-Ua": "Not_A Brand",
-    "Sec-Ch-Ua-Mobile": "?0",
-    "Sec-Ch-Ua-Platform": "macOS",
-    'User-agent': 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/107.0.0.0 Safari/537.36'
-}
-#extract and transform
-def get_amazon_books(num_books,ti):
-    base_url = 'https://www.amazon.com/s?k=data+engineering+books'
+def get_amazon_books(num_books, max_pages=20,ti):
+    """
+    Scrape Amazon for data engineering books using Selenium.
+    """
+    base_url = "https://www.amazon.com/s?k=data+engineering+books"
+    books = []
+    seen_titles = set()
+    
+    # Setup headless Chrome
+    options = Options()
+    options.add_argument("--headless")  # Run browser in background
+    options.add_argument("--disable-gpu")
+    options.add_argument("--no-sandbox")
+    options.add_argument("start-maximized")
+    options.add_argument("window-size=1920,1080")
+    driver = webdriver.Chrome(service=Service(ChromeDriverManager().install()), options=options)
 
-    books=[]
-    seen_titles=set()
-    page=1
-    while len(books) < num_books:
-        url = f"${base_url}&page=${page}"
-        response = requests.get(url,headers=headers)
-        if response.status_code == 200:
-            soup = BeautifulSoup(response.content,"html.parser")
-            book_containers = soup.find_all("div",{"class":"s-result-item"})
+    page = 1
+    while len(books) < num_books and page <= max_pages:
+        url = f"{base_url}&page={page}"
+        print(f"Fetching page {page} ...")
+        driver.get(url)
+        time.sleep(random.uniform(2, 4))  # wait for page to load
 
-            for book in book_containers:
-                title = book.find("span",{"class":"a-text-normal"})
-                author = book.find("a",{"class":"a-size-base"})
-                price = book.find("span",{"class":"a-price-whole"})
-                rating = book.find("span",{"class":"a-icon-alt"})
-                if title and author and price and rating:
-                    book_title=title.text.strip()
-                    if book_title not in seen_titles:
-                        seen_titles.add(book_title)
-                        books.append({
-                            "Title":book_title,
-                            "Author":author.text.strip(),
-                            "Price":price.text.strip(),
-                            "Rating":rating.text.strip()
+        results = driver.find_elements(By.XPATH, "//span[@data-component-type='s-search-results']")
+        if not results:
+            print("No results found, stopping.")
+            break
 
-                        })
-                    page+=1
-                else:
-                    print("failed to retrieve page")
-                    break
-    books=books[:num_books]
+        for book in results:
+            try:
+                title = book.find_element(By.XPATH, ".//div/a/h2").text.strip()
+            except:
+                title = None
+            try:
+                price = book.find_element(By.XPATH, ".//span[@class='a-price-whole']").text.strip()
+            except:
+                price = None
+            try:
+                rating = book.find_element(By.XPATH, ".//div[@class='a-section a-spacing-none a-spacing-top-micro']/div[@class='a-row a-size-small']/span[@class='a-size-small a-color-base']").text.strip()
+            except:
+                rating = None
+
+            if not title or title in seen_titles:
+                continue
+
+            seen_titles.add(title)
+            books.append({
+                "Title": title,
+                "Price": price,
+                "Rating": rating
+            })
+
+            if len(books) >= num_books:
+                break
+
+        page += 1
+
+    driver.quit()
     df = pd.DataFrame(books)
-    df.drop_duplicates(subset="Title",inplace=True)
-    #push the dataframe to xcom
     ti.xcom_push(key="book_data",value=df.to_dict('records'))
+
 
 #create and store data in table on postgres
 def insert_book_data_into_postgres(ti):
